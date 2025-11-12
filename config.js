@@ -35,14 +35,14 @@ var config = {
     <div class="cover-text">
       <p>
       The size and age of salmon returning to Alaska rivers is generally declining across species. 
-      Understanding why requires more than a single dataset or perspective—it demands finding, connecting, 
+      Understanding why requires more than a single dataset or perspective. It demands finding, connecting, 
       and piecing together information scattered across agencies, decades, and regions.
       </p>
 
       <p>
       Making these data findable and aligned transforms a tangle of disconnected records into a clear picture 
       of change. With integrated datasets, long-term patterns emerge. With synthesis, hidden trends become visible. 
-      And with visualization, anyone can explore how Alaska’s salmon—and the communities that depend on them—are being transformed.
+      And with visualization, anyone can explore how Alaska’s salmon, and the communities that depend on them, are being transformed.
       </p>
 
     </div>
@@ -64,17 +64,24 @@ var config = {
       id: "sasap-regions-chapter",
       alignment: "left",
       hidden: false,
-      title:
-        "Salmon Sampling and Reporting in the Arctic-Yukon-Kuskokwim (AYK) Region",
-      image: "./assets/adfg-geographicRegions.jpg",
-      // description:
+      title: "SASAP Regions",
+      image: "./assets/SASAP-logo.jpg",
+      description: `SASAP regions refer to the geographical and socio-ecological regions defined in the SASAP project 
+      to organize and standardize salmon data across Alaska based on ecological, cultural, and management boundaries. 
+      These regions act as data aggregation units for:
+        •	subsistence harvest statistics
+        •	commercial catch
+        •	escapement data
+        •	ASL (age, sex, length) sampling
+        •	salmon runs and productivity
+        •	climate and habitat information`,
       //   "This chapter shows all geographic regions defined in the dataset doi:10.5063/QV3JZW, displayed as bounding boxes on the map.",
-      description: `Age, sex, and length (ASL) data are collected from thousands of Chinook <i>Oncorhynchus tshawytscha</i>, summer
-          chum <i>O. keta</i>, fall chum <i>O. keta</i>, sockeye <i>O. nerka</i> and coho salmon <i>O. kisutch</i> in the Arctic-Yukon-Kuskokwim
-          (AYK) Region every year.<br><br>
-          ASL data are obtained from commercial and subsistence harvests, as well as escapement and test fishery projects.<br><br>
-          The regions highlighted on this map indicate all the geographic regions where the Alaska Department of Fish and Game conduct salmon sampling and reporting in the AYK Region.<br><br>
-          <strong>Dataset Source:</strong> <a href="https://knb.ecoinformatics.org/view/doi:10.5063/QV3JZW" target="_blank">doi:10.5063/QV3JZW</a>`,
+      // description: `Age, sex, and length (ASL) data are collected from thousands of Chinook <i>Oncorhynchus tshawytscha</i>, summer
+      //     chum <i>O. keta</i>, fall chum <i>O. keta</i>, sockeye <i>O. nerka</i> and coho salmon <i>O. kisutch</i> in the Arctic-Yukon-Kuskokwim
+      //     (AYK) Region every year.<br><br>
+      //     ASL data are obtained from commercial and subsistence harvests, as well as escapement and test fishery projects.<br><br>
+      //     The regions highlighted on this map indicate all the geographic regions where the Alaska Department of Fish and Game conduct salmon sampling and reporting in the AYK Region.<br><br>
+      //     <strong>Dataset Source:</strong> <a href="https://knb.ecoinformatics.org/view/doi:10.5063/QV3JZW" target="_blank">doi:10.5063/QV3JZW</a>`,
       location: {
         // center: [-160, 60], // rough center of Alaska
         // zoom: 4,
