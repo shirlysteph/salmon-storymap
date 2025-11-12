@@ -1,0 +1,23 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bristol Bay"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-162.2713, 56.8716],
+            [-152.7319, 56.8716],
+            [-152.7319, 60.9278],
+            [-162.2713, 60.9278],
+            [-162.2713, 56.8716]
+          ]
+        ]
+      }
+    }
+  ]
+}
