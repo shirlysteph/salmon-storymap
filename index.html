@@ -12,6 +12,10 @@
       type="image/x-icon"
       href="https://raw.githubusercontent.com/mapbox/assembly/publisher-staging/src/svgs/mapbox.svg"
     />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <script src="https://api.tiles.mapbox.com/mapbox-gl-js/v3.8.0/mapbox-gl.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
     <link
@@ -75,11 +79,19 @@
 
       #header h2 {
         /* font-size: 1.5em; */
-        font-size: 1.2em;
+        /* font-size: 1.2em;
         font-weight: 400;
-        margin-top: 20px;
+        margin-top: 20px; */
         text-align: center;
-        line-height: 2;
+        /* line-height: 2; */
+
+        font-style: italic;
+        font-weight: 500;
+        color: #ffffff;
+        text-shadow: -1px -1px 2px rgba(0, 0, 0, 0.9),
+          1px -1px 2px rgba(0, 0, 0, 0.9), -1px 1px 2px rgba(0, 0, 0, 0.9),
+          1px 1px 2px rgba(0, 0, 0, 0.9);
+        letter-spacing: 0.5px;
       }
 
       #header p {
@@ -287,7 +299,7 @@
         z-index: 1;
       }
 
-      #cover-intro .cover-overlay {
+      /* #cover-intro .cover-overlay {
         position: absolute;
         inset: 0;
         display: flex;
@@ -297,7 +309,7 @@
         padding-top: 10vh;
         pointer-events: none;
         padding-top: calc(var(--banner-h) + 6vh);
-      }
+      } */
 
       #cover-intro .cover-text {
         max-width: 5000px;
@@ -307,6 +319,7 @@
         border-radius: 12px;
         text-align: center;
         pointer-events: auto; /* allow links/buttons */
+        margin-top: 8vh;
       }
 
       #cover-intro .image-credit,
@@ -332,18 +345,21 @@
         min-height: 100vh;
         padding-bottom: 0;
         margin-bottom: 0;
-        margin-top: 20px;
+        margin-top: 0;
       }
 
       /* Keep your overlay on top */
       #cover-intro .cover-overlay {
-        /* position: absolute; */
+        position: absolute;
         inset: 0;
         display: flex;
-        align-items: center;
+        align-items: flex-start;
         justify-content: center;
         z-index: 2;
         pointer-events: none;
+        padding-top: 20vh;
+        padding-top: calc(var(--banner-h) + 50vh);
+        width: 800px;
       }
       /* Add breathing room before the next chapter */
       #cover-intro + .step {
@@ -662,7 +678,7 @@
         // Create banner above header
         var banner = document.createElement("div");
         banner.setAttribute("id", "top-banner");
-        banner.innerText = "🌊 State of Alaska's Salmon and People Story Map"; // customize text
+        banner.innerText = "🌊 Visualizing SASAP Data in a Story Map Framework";
         story.appendChild(banner);
 
         story.appendChild(header);
