@@ -1,0 +1,298 @@
+"Area","Species","Region","System","Lower","Upper","Type","Year.Implemented","X2001","X2002","X2003","X2004","X2005","X2006","X2007","X2008","X2009"
+"Western","Sockeye","AK Peninsula","Bear River Early Run",176000,293000,"SEG","2004",177495,178480,226201,354565,332248,262995,206233,125526,216237
+"Western","Sockeye","AK Peninsula","Bear River Late Run",117000,195000,"SEG","2004",300000,96520,139799,80435,221752,182005,224767,195474,133263
+"Western","Pink","AK Peninsula","Bechevin Bay Section (even year)",31000,NA,"lower-bound SEG","2004",NA,10700,NA,84300,NA,116075,NA,11900,NA
+"Western","Pink","AK Peninsula","Bechevin Bay Section (odd year)",1600,NA,"lower-bound SEG","2004",6500,NA,800,NA,8720,NA,16800,NA,72000
+"Western","Sockeye","AK Peninsula","Christianson Lagoon",25000,50000,"SEG","1980s",36400,42700,52200,75400,54500,41505,43525,114000,48100
+"Western","Sockeye","AK Peninsula","Cinder River",12000,48000,"SEG","2007",51204,11500,88700,55050,96000,52100,123000,96800,102600
+"Western","Sockeye","AK Peninsula","Ilnik River",40000,60000,"SEG","1991",58000,43000,69000,82000,154000,88000,93000,44300,66000
+"Western","Sockeye","AK Peninsula","Meshik River",20000,60000,"SEG","2007",100500,47250,94000,82200,96100,114010,45500,61250,63500
+"Western","Sockeye","AK Peninsula","Mortensen Lagoon",3200,6400,"SEG","late 1980s",9100,5205,16804,7215,21703,14688,6200,5600,25000
+"Western","Chinook","AK Peninsula","Nelson River",2400,4400,"BEG","2004",5543,6750,5154,6959,4993,2516,2492,5012,2048
+"Western","Coho","AK Peninsula","Nelson River",18000,NA,"lower-bound SEG","2004",36000,38000,28000,52500,24000,19000,19000,24000,22000
+"Western","Sockeye","AK Peninsula","Nelson River",97000,219000,"BEG","2004",201962,315689,343511,480097,303000,215000,180000,141600,157000
+"Western","Sockeye","AK Peninsula","North Creek",4400,8000,"SEG","late 1980s",8000,10100,10200,15000,45000,7530,16800,38000,8000
+"Western","Chum","AK Peninsula","Northern District",119600,239200,"SEG","2007",285900,262800,214660,139350,103675,382583,243334,228537,154131
+"Western","Chum","AK Peninsula","Northwestern District",100000,215000,"SEG","2007",406800,417100,236000,295600,192965,193460,335450,241750,84460
+"Western","Sockeye","AK Peninsula","Orzinski Lake",15000,20000,"SEG","1992",31200,42849,70690,75450,44797,18000,10643,36839,21457
+"Western","Sockeye","AK Peninsula","Sandy River",34000,74000,"SEG","2007",51000,49000,66000,32000,101000,48000,44700,32200,36000
+"Western","Chum","AK Peninsula","South Central District",89800,179600,"SEG","1992",155500,129400,79000,184800,235700,119600,126000,140450,18600
+"Western","Pink","AK Peninsula","South Peninsula Total (even year)  ",1684600,3729300,"SEG","2007",NA,3762800,NA,8269410,NA,2862250,NA,3338370,NA
+"Western","Pink","AK Peninsula","South Peninsula Total (odd year)",1637800,3275700,"SEG","2007",2965120,NA,5511220,NA,6165634,NA,2680213,NA,3067000
+"Western","Chum","AK Peninsula","Southeastern District",106400,212800,"SEG","1992",318300,204150,218810,367200,412500,405300,201451,277450,106500
+"Western","Chum","AK Peninsula","Southwestern District",133400,266800,"SEG","1992",277021,268000,193030,180000,317910,231935,398010,171250,385730
+"Western","Sockeye","AK Peninsula","Swanson Lagoon",6000,16000,"SEG","2007",10600,10000,16100,24300,2400,376,9200,5500,1000
+"Western","Coho","AK Peninsula","Thin Point Lake",3000,NA,"lower-bound SEG","2004",28000,18000,25000,9600,17500,9750,9000,3200,900
+"Western","Sockeye","AK Peninsula","Thin Point Lake",14000,28000,"SEG","late 1980s",47900,51000,40000,34500,21000,11510,21550,18900,33500
+"Western","Chum","AK Peninsula","Unimak District",800,NA,"lower-bound SEG","2007",400,1200,200,400,4200,7915,1200,2800,1400
+"Central","Chinook","Bristol Bay","Alagnak River",2700,NA,"lower-bound SEG","2007",5458,3675,8209,6755,5084,4278,3455,1825,1957
+"Central","Sockeye","Bristol Bay","Alagnak River",320000,NA,"lower-bound SEG","2007",721000,767000,3676000,5397000,4219000,1774000,2466000,2181000,971000
+"Central","Chinook","Bristol Bay","Egegik River",450,NA,"lower-bound SEG","2007",389,646,790,579,335,196,458,162,350
+"Central","Sockeye","Bristol Bay","Egegik River",800000,1400000,"SEG","1995",969000,1036000,1152000,1290000,1622000,1465000,1433000,1260000,1146000
+"Central","Sockeye","Bristol Bay","Igushik River",150000,300000,"SEG","2000",410000,123000,194000,110000,366000,305000,415000,1055000,514000
+"Central","Sockeye","Bristol Bay","Kvichak River (off-peak)",2000000,10000000,"SEG","1997",1095000,704000,1687000,5500000,2320000,3068000,2810000,2758000,2266000
+"Central","Chinook","Bristol Bay","Naknek River",5000,NA,"lower-bound SEG","2007",6340,7503,6081,12878,NA,NA,5498,6559,3305
+"Central","Sockeye","Bristol Bay","Naknek River",800000,1400000,"SEG","1984",1830000,1264000,1831000,1939000,2745000,1953000,2945000,2473000,1169000
+"Central","Chinook","Bristol Bay","Nushagak River",40000,80000,"SEG","2007",84665,81061,72420,107683,163506,117364,53344,88758,73295
+"Central","Chum","Bristol Bay","Nushagak River",190000,NA,"lower-bound SEG","2007",564724,419964,295413,283811,456025,661002,161483,326300,438481
+"Central","Sockeye","Bristol Bay","Nushagak River",237000,760000,"OEG","1997",811000,316000,581000,492000,1050000,548000,518000,493000,484000
+"Central","Sockeye","Bristol Bay","Nushagak River",340000,760000,"SEG","1997",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Central","Chinook","Bristol Bay","Togiak River",93000,NA,"lower-bound SEG","2007",13110,9515,NA,NA,NA,NA,NA,NA,NA
+"Central","Sockeye","Bristol Bay","Togiak River",120000,270000,"BEG","2007",303000,179000,232000,136000,156000,312000,270000,206000,314000
+"Central","Sockeye","Bristol Bay","Ugashik River",500000,1200000,"SEG","1995",866000,906000,790000,815000,800000,36586,2599000,596000,1364000
+"Central","Sockeye","Bristol Bay","Wood River",700000,1500000,"SEG","2000",1459000,1284000,1460000,1543000,1497000,36742,1528000,1725000,1319000
+"Western","Chinook","Chignik","Chignik River",1300,2700,"BEG","2002",3028,3541,6412,7840,6486,3535,2000,1730,1680
+"Western","Sockeye","Chignik","Chignik River Early Run",350000,400000,"SEG","2005",744013,380701,350004,363800,355091,366497,361091,377579,391476
+"Western","Sockeye","Chignik","Chignik River Late Run",200000,400000,"SEG","2008",392905,343616,334119,214459,225336,368996,293883,328479,328586
+"Western","Chum","Chignik","Entire Chignik Area",57400,NA,"lower-bound SEG","2008",550800,235634,300325,349518,308700,93489,238098,197259,214959
+"Western","Pink","Chignik","Entire Chignik Area (even year)",200000,600000,"SEG","2008",NA,832879,NA,830060,NA,356425,NA,840960,NA
+"Western","Pink","Chignik","Entire Chignik Area (odd year)",500000,800000,"SEG","2008",1392581,NA,1709805,NA,1414050,NA,1169600,NA,865090
+"Western","Sockeye","Kodiak","Afognak (Litnik) River",20000,50000,"BEG","2005",24271,19520,27766,15181,21577,22933,21070,26874,31358
+"Western","Coho","Kodiak","American River",400,900,"SEG","2005",533,1034,511,753,339,2033,307,700,639
+"Western","Chinook","Kodiak","Ayakulik River",4800,9600,"BEG","2003",13929,12552,17557,24830,8340,3106,6410,3071,2615
+"Western","Sockeye","Kodiak","Ayakulik River",200000,500000,"SEG","2005",218892,229292,197892,275238,251906,87780,283042,162888,315184
+"Western","Sockeye","Kodiak","Buskin Lake",8000,13000,"SEG","1996",20556,17174,23870,22023,15468,17734,16502,5900,7757
+"Western","Coho","Kodiak","Buskin River",3200,7200,"BEG","2005",13494,10649,13150,9599,16596,13348,9001,9028,10624
+"Western","Sockeye","Kodiak","Frazer Lake",75000,170000,"BEG","2008",85317,85317,201679,120664,136948,89516,120186,105363,101845
+"Western","Chinook","Kodiak","Karluk River",3600,7300,"BEG","2003",4453,7175,7256,7525,4798,3548,1544,752,1308
+"Western","Sockeye","Kodiak","Karluk River Early Run",110000,250000,"BEG","2008",337098,453495,448001,389041,268301,200641,279390,82071,52466
+"Western","Sockeye","Kodiak","Karluk River Late Run",170000,380000,"BEG","2005",526438,412081,630709,331162,513661,289732,267185,164419,277611
+"Western","Pink","Kodiak","Kodiak Archipelago",2000000,5000000,"SEG","2005",2986620,7494477,4088412,8074963,3688158,5086372,2208678,2924708,4707894
+"Western","Chum","Kodiak","Kodiak Archipelago Aggregate",151000,NA,"lower-bound SEG","2008",263225,333416,265773,168696,206755,441409,206983,101482,202039
+"Western","Sockeye","Kodiak","Little River",3000,NA,"lower-bound SEG","2008",2700,36000,50500,16000,3000,3500,8500,2300,1500
+"Western","Chum","Kodiak","Mainland District",104000,NA,"lower-bound SEG","2008",294700,197175,114750,364395,37500,346140,87350,122425,103656
+"Western","Pink","Kodiak","Mainland District",250000,750000,"SEG","2005",407000,901925,1008550,711555,268050,778200,315300,236500,430100
+"Western","Sockeye","Kodiak","Malina Creek",1000,10000,"SEG","2005",22490,32214,12000,20000,3180,6400,1900,3690,1400
+"Western","Coho","Kodiak","Olds River",1000,2200,"SEG","2005",3454,580,1534,1860,2495,1912,868,697,656
+"Western","Coho","Kodiak","Pasagshak River",1200,3300,"SEG","2005",5707,5825,8886,3402,3773,937,1896,3875,2385
+"Western","Sockeye","Kodiak","Pasagshak River",3000,12000,"SEG","2005",3800,4750,8000,46400,22000,6300,14300,14900,1400
+"Western","Sockeye","Kodiak","Saltery Lake",15000,30000,"BEG","2001",45608,36336,57993,54800,28500,28000,17200,49266,46591
+"Western","Sockeye","Kodiak","Uganik Lake",24000,NA,"lower-bound SEG","2008",3500,25400,51000,83600,7500,26700,35000,64700,53700
+"Western","Sockeye","Kodiak","Upper Station River Early Run",30000,65000,"SEG","2005",66794,36802,76175,78487,60349,24997,31895,38800,34585
+"Western","Sockeye","Kodiak","Upper Station River Late Run",120000,265000,"BEG","2005",74407,150349,200894,177108,156401,153153,149709,184856,161736
+"AYK","Chum","Kotzebue","Kotzebue Sound Aggregate",196000,421000,"BEG","2007",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"AYK","Chum","Kotzebue","Noatak and Eli Rivers",42000,91000,"SEG","2007",NA,NA,NA,53058,NA,39785,NA,270747,69872
+"AYK","Chum","Kotzebue","Salmon River",3300,7200,"SEG","2007",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"AYK","Chum","Kotzebue","Squirrel River",4900,10500,"SEG","2007",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"AYK","Chum","Kotzebue","Tutuksuk River",1400,3000,"SEG","2007",NA,NA,NA,NA,1736,NA,NA,NA,NA
+"AYK","Chum","Kotzebue","Upper Kobuk w/ Selby River",9700,21000,"SEG","2007",13420,NA,11175,26018,NA,48750,NA,42622,45155
+"AYK","Chinook","Kuskokwim","Aniak River",1200,2300,"SEG","2005",NA,1856,3514,5569,NA,5639,3984,3222,NA
+"AYK","Chum","Kuskokwim","Aniak River",220000,480000,"SEG","2007",408830,472346,477544,672931,1151505,1108626,696801,427911,479531
+"AYK","Chinook","Kuskokwim","Cheeneetnuk River (Stony R)",340,1300,"SEG","2005",NA,730,810,918,1155,1015,NA,290,323
+"AYK","Chinook","Kuskokwim","Gagaryah River (Stony R)",300,830,"SEG","2005",143,452,1093,670,788,531,1035,177,303
+"AYK","Chinook","Kuskokwim","George River",3100,7900,"SEG","2007",3309,2444,4693,5207,3845,4357,4883,2698,3663
+"AYK","Chinook","Kuskokwim","Holitna River",970,2100,"SEG","2005",1130,1741,NA,4842,2795,3924,NA,832,NA
+"AYK","Chinook","Kuskokwim","Kanektok River",3500,8000,"SEG","2005",6483,NA,6206,28375,13926,8433,NA,NA,NA
+"AYK","Chum","Kuskokwim","Kanektok River",5200,NA,"lower-bound SEG","2005",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"AYK","Sockeye","Kuskokwim","Kanektok River",14000,34000,"SEG","2005",38610,NA,21335,78380,110730,382800,NA,NA,NA
+"AYK","Chinook","Kuskokwim","Kisaralik River",400,1200,"SEG","2005",NA,2285,688,6913,4112,4734,1373,1200,NA
+"AYK","Chinook","Kuskokwim","Kogrukluk River",5300,14000,"SEG","2005",9298,10104,11771,19651,21993,19414,13029,9730,9517
+"AYK","Chum","Kuskokwim","Kogrukluk River",15000,49000,"SEG","2005",30569,51570,23413,24201,197707,180597,49505,44978,83711
+"AYK","Coho","Kuskokwim","Kogrukluk River",13000,28000,"SEG","2005",19387,14516,74604,27041,24113,17011,27033,29661,23009
+"AYK","Chinook","Kuskokwim","Kwethluk River",6000,11000,"SEG","2007",NA,8502,14474,28605,NA,14224,13267,5312,5710
+"AYK","Chinook","Kuskokwim","Middle Fork Goodnews River",1500,2900,"BEG","2007",5398,3085,2389,4348,4529,4559,3852,2161,1630
+"AYK","Chum","Kuskokwim","Middle Fork Goodnews River",12000,NA,"lower-bound SEG","2005",26820,30300,21637,31616,26690,54699,49285,44699,19713
+"AYK","Coho","Kuskokwim","Middle Fork Goodnews River",12000,NA,"lower-bound SEG","2005",19387,27364,52810,47916,15683,15969,20975,36630,19933
+"AYK","Sockeye","Kuskokwim","Middle Fork Goodnews River",18000,40000,"SEG","2007",21024,22101,44387,55926,113809,126772,72282,50459,25460
+"AYK","Sockeye","Kuskokwim","North (Main) Fork Goodnews R.",5500,19500,"SEG","2005",29340,2626,50140,31695,NA,78100,NA,NA,NA
+"AYK","Chinook","Kuskokwim","North (Main) Fork Goodnews River",640,3300,"SEG","2005",3561,1195,3935,7462,NA,4159,NA,NA,NA
+"AYK","Chinook","Kuskokwim","Salmon River (Aniak R)",330,1200,"SEG","2005",598,1236,1292,2177,4097,NA,1458,1061,NA
+"AYK","Chinook","Kuskokwim","Salmon River (Pitka Fork)",470,1600,"SEG","2005",1033,1276,1371,1138,1809,928,1014,1305,632
+"AYK","Chinook","Kuskokwim","Tuluksak River",1000,2100,"SEG","2007",997,1346,1064,1475,2653,1044,374,665,404
+"Central","Sockeye","Lower Cook Inlet","Aialik Lake",3700,8000,"SEG","2002",5100,6100,5370,10100,5250,4760,5370,4200,3100
+"Central","Sockeye","Lower Cook Inlet","Amakdedori Creek",1250,2600,"SEG","2002",2690,3200,11800,7200,1710,300,3830,3200,2160
+"Central","Chinook","Lower Cook Inlet","Anchor River ",5000,NA,"lower-bound SEG","2008",NA,NA,9238,12016,11156,8945,9622,5806,3455
+"Central","Pink","Lower Cook Inlet","Barabara Creek",1900,8950,"SEG","2002",2287,3241,5062,5395,14440,3554,25168,16557,2583
+"Central","Pink","Lower Cook Inlet","Bear & Salmon Creeks",5000,23500,"SEG","2005",3025,2689,4435,1236,34452,9033,NA,NA,NA
+"Central","Sockeye","Lower Cook Inlet","Bear Lake",700,8300,"SEG","2002",8606,8441,9498,8061,10285,8338,8421,9000,9977
+"Central","Chum","Lower Cook Inlet","Big Kamishak River",9350,24000,"SEG","2002",36341,17350,16357,57897,25717,58173,14787,4495,15026
+"Central","Pink","Lower Cook Inlet","Brown's Peak Creek",2450,18800,"SEG","2002",19166,27480,285049,18100,60983,35703,249383,17400,63605
+"Central","Chum","Lower Cook Inlet","Bruin River",6000,10250,"SEG","2002",21782,9852,13080,15886,21208,7000,3055,17535,10071
+"Central","Pink","Lower Cook Inlet","Bruin River",18650,155750,"SEG","2002",18522,1598454,138674,66494,98346,515114,350420,150717,1067351
+"Central","Sockeye","Lower Cook Inlet","Chenik Lake",1880,9300,"SEG","2002",250,4650,13825,17006,14507,13868,18288,11284,15200
+"Central","Pink","Lower Cook Inlet","China Poot Creek",2900,8200,"SEG","2002",6639,6543,6694,3335,9223,7242,6235,5086,1120
+"Central","Chum","Lower Cook Inlet","Cottonwood Creek",5750,12000,"SEG","2002",15868,42194,72764,16277,17914,13243,12522,11561,19405
+"Central","Chinook","Lower Cook Inlet","Deep Creek ",350,800,"SEG","2002",551,696,1008,1075,1076,507,553,205,483
+"Central","Sockeye","Lower Cook Inlet","Delight Lake",5950,12550,"SEG","2002",10110,19555,7538,7262,15200,10929,43963,23933,12700
+"Central","Sockeye","Lower Cook Inlet","Desire Lake",8800,15200,"SEG","2002",5470,16000,8400,10700,4820,18600,10000,10700,16000
+"Central","Pink","Lower Cook Inlet","Desire Lake Creek",1900,20200,"SEG","2002",67480,78410,34766,24258,45980,74774,11820,9546,73926
+"Central","Chum","Lower Cook Inlet","Dogfish Lagoon",3350,9150,"SEG","2002",6068,10062,13287,3617,2746,5394,4919,6200,4380
+"Central","Sockeye","Lower Cook Inlet","English Bay",6000,13500,"SEG","2002",10508,15277,19422,15310,8188,15454,16487,11996,18176
+"Central","Pink","Lower Cook Inlet","Humpy Cove",900,3200,"SEG","2002",330,1832,2563,990,14586,1905,NA,NA,NA
+"Central","Pink","Lower Cook Inlet","Humpy Creek",21650,85550,"SEG","2002",30463,37051,90853,28945,93756,48368,53989,90870,5207
+"Central","Chum","Lower Cook Inlet","Iniskin Bay",7850,13700,"SEG","2002",13754,28486,18709,22044,16461,15640,5340,20042,30821
+"Central","Chum","Lower Cook Inlet","Island Creek",6400,15600,"SEG","2002",6270,15251,16274,15135,20666,5615,3092,12935,9295
+"Central","Pink","Lower Cook Inlet","Island Creek",7200,28300,"SEG","2002",81764,44105,118637,33573,26404,107683,87235,49719,44527
+"Central","Chum","Lower Cook Inlet","Little Kamishak River",6550,23800,"SEG","2002",27184,16400,22194,45342,12066,42929,15569,21265,4213
+"Central","Chum","Lower Cook Inlet","McNeil River",24000,48000,"SEG","2008",16856,17520,29306,14613,22496,17403,21629,10617,25024
+"Central","Sockeye","Lower Cook Inlet","Mikfik Lake",6300,12150,"SEG","2002",5350,16650,12830,14020,5970,17700,11190,5560,15130
+"Central","Chinook","Lower Cook Inlet","Ninilchik River ",550,1300,"SEG","2008",897,897,517,679,1259,1013,543,586,528
+"Central","Pink","Lower Cook Inlet","Port Chatham",7800,21000,"SEG","2002",17921,18078,34979,26375,44389,24210,14451,16354,25291
+"Central","Chum","Lower Cook Inlet","Port Dick Creek",1900,4450,"SEG","2002",1801,12321,5595,8620,4848,2786,2753,11774,5592
+"Central","Pink","Lower Cook Inlet","Port Dick Creek",18550,58300,"SEG","2002",44692,108072,107575,13323,122236,51500,44170,34228,41681
+"Central","Chum","Lower Cook Inlet","Port Graham River",1450,4800,"SEG","2002",6037,5253,2925,1177,743,2231,1882,1802,1029
+"Central","Pink","Lower Cook Inlet","Port Graham River",7700,19850,"SEG","2002",10260,58527,14916,44010,69095,31173,25595,24720,13996
+"Central","Chum","Lower Cook Inlet","Rocky River",1200,5400,"SEG","2002",2990,5655,5549,17159,6060,11200,1600,3763,2500
+"Central","Pink","Lower Cook Inlet","Rocky River",9350,54250,"SEG","2002",72951,112527,287443,53760,198671,67840,189992,90876,173583
+"Central","Pink","Lower Cook Inlet","S. Nuka Island Creek",2700,14250,"SEG","2002",20654,14811,41366,6432,11199,5100,6645,12300,19934
+"Central","Pink","Lower Cook Inlet","Seldovia Creek",19050,38950,"SEG","2002",12259,26938,35135,56763,98602,70045,69405,53484,14619
+"Central","Pink","Lower Cook Inlet","Sunday Creek",4850,28850,"SEG","2002",26231,81949,346657,31497,116170,70037,394797,20434,106296
+"Central","Pink","Lower Cook Inlet","Thumb Cove",2350,8850,"SEG","2002",3121,3694,5050,4250,8668,5205,NA,NA,NA
+"Central","Pink","Lower Cook Inlet","Tonsina Creek",500,5850,"SEG","2002",2780,6949,5180,3450,9922,6453,NA,NA,NA
+"Central","Pink","Lower Cook Inlet","Tutka Creek",6500,17000,"SEG","2002",4451,15884,30866,17846,133600,25824,5664,14144,3770
+"Central","Chum","Lower Cook Inlet","Ursus Cove",6050,9850,"SEG","2002",37699,17144,30410,15988,12176,15663,20897,6502,12946
+"Central","Pink","Lower Cook Inlet","Windy Creek Left",3650,29950,"SEG","2002",61813,28946,82814,23286,72031,65155,18339,64068,57263
+"Central","Pink","Lower Cook Inlet","Windy Creek Right",3350,10950,"SEG","2002",10300,14401,23341,11974,22174,17146,32297,12491,15012
+"AYK","Chum","Norton Sound","Bonanza River",2300,3400,"SEG","2005",4745,3199,1664,2166,5534,708,8491,1000,6744
+"AYK","Chum","Norton Sound","Eldorado River",6000,9200,"SEG","2005",11635,10243,3591,3273,10426,41985,21312,6746,4943
+"AYK","Chinook","Norton Sound","Fish River/Boston Creek",100,NA,"lower-bound SEG","2005",33,NA,240,112,46,NA,NA,NA,67
+"AYK","Chum","Norton Sound","Flambeau River",4100,6300,"SEG","2005",10456,6804,3380,7667,7692,27828,12006,11618,4075
+"AYK","Sockeye","Norton Sound","Glacial Lake",800,1600,"SEG","2005",2020,320,865,970,3730,5810,1505,540,169
+"AYK","Chinook","Norton Sound","Kwiniuk River",300,550,"SEG","2005",261,778,744,663,342,195,194,237,444
+"AYK","Chum","Norton Sound","Kwiniuk River",11500,23000,"OEG","2001",16598,37995,12123,10362,12083,39519,27756,9462,8733
+"AYK","Coho","Norton Sound","Kwiniuk River",650,1300,"SEG","2005",NA,NA,760,1237,NA,NA,5174,2676,NA
+"AYK","Pink","Norton Sound","Kwiniuk River",8400,NA,"lower-bound SEG","2005",8423,1114410,22329,3054684,341048,1347087,54255,1442249,42957
+"AYK","Chum","Norton Sound","Niukluk River",30000,NA,"lower-bound SEG","2005",30662,35307,20018,10770,25598,29199,50994,12078,15879
+"AYK","Coho","Norton Sound","Niukluk River",2400,6100,"SEG","2007",3468,7391,1282,2064,2727,11169,3498,13779,6861
+"AYK","Pink","Norton Sound","Niukluk River",10500,NA,"lower-bound SEG","2005",41625,636404,75855,1022236,270424,1371919,43617,669234,24204
+"AYK","Chum","Norton Sound","Nome River",2900,4300,"SEG","2005",2859,1720,1957,3903,5584,5678,7034,2607,1565
+"AYK","Pink","Norton Sound","Nome River (even year)",13000,NA,"lower-bound SEG","2005",NA,35057,NA,1051146,NA,578555,NA,1186554,NA
+"AYK","Pink","Norton Sound","Nome River (odd year)",3200,NA,"lower-bound SEG","2005",3138,NA,11402,NA,285759,NA,24395,NA,16490
+"AYK","Pink","Norton Sound","North River",25000,NA,"lower-bound SEG","2005",24737,321756,280212,1149294,1670934,2169890,583320,240286,189939
+"AYK","Coho","Norton Sound","North River (Unalakleet R.)",550,1100,"SEG","2005",NA,800,NA,1386,1963,NA,2349,2744,2830
+"AYK","Chinook","Norton Sound","North River (Unalakleet R)",1200,2600,"SEG","2005",1337,1484,1452,1104,1015,906,1948,903,2352
+"AYK","Sockeye","Norton Sound","Salmon Lake/Grand Central River",4000,8000,"SEG","2005",9400,3592,20290,25860,42240,41780,20112,11672,272
+"AYK","Chinook","Norton Sound","Shaktoolik River",400,800,"SEG","2005",341,82,15,91,74,150,412,NA,129
+"AYK","Chum","Norton Sound","Sinuk River",4000,6200,"SEG","2005",10718,6333,3482,3197,4710,4834,16481,1000,2232
+"AYK","Chum","Norton Sound","Snake River",1600,2500,"SEG","2005",2182,2776,2201,2145,2948,4128,8144,1244,891
+"AYK","Chum","Norton Sound","Solomon River",1100,1600,"SEG","2005",1949,2150,806,1436,1914,2062,3469,1000,918
+"AYK","Chum","Norton Sound","Subdistrict 1 Aggregate",23000,35000,"BEG","2001",44553,33225,17081,23787,38808,87223,76937,25215,21368
+"AYK","Chum","Norton Sound","Tubutuluk River",9200,18400,"OEG","2001",NA,NA,1799,NA,4842,NA,7045,NA,3161
+"AYK","Chinook","Norton Sound","Unalakleet/Old Woman River",550,1100,"SEG","2005",NA,61,168,398,510,NA,821,NA,1368
+"AYK","Chum","Norton Sound","Unalakleet/Old Woman River",2400,4800,"SEG","2005",NA,NA,NA,NA,1530,NA,1902,NA,7143
+"Central","Pink","Prince William Sound","All Districts Combined (even year)",1250000,2750000,"SEG","2003",NA,943177,NA,1996223,NA,1187595,NA,862419,NA
+"Central","Pink","Prince William Sound","All Districts Combined (odd year)",1250000,2750000,"SEG","2003",2000386,NA,2857289,NA,4669168,NA,1509133,NA,1828801
+"Central","Coho","Prince William Sound","Bering River",13000,33000,"SEG","2003",30007,34200,32475,30185,44542,33192,33062,28932,22141
+"Central","Sockeye","Prince William Sound","Bering River",20000,35000,"SEG","2003",8423,24715,32840,25135,30890,14671,21471,18396,17022
+"Central","Chum","Prince William Sound","Coghill District",8000,NA,"lower-bound SEG","2006",13388,7430,19729,9685,11979,15900,14052,39660,36724
+"Central","Sockeye","Prince William Sound","Coghill Lake",20000,40000,"SEG","2006",38558,28323,75427,30569,30313,24157,70001,29298,19293
+"Central","Chinook","Prince William Sound","Copper River",24000,NA,"lower-bound SEG","2003",28208,21502,34034,30628,21607,58489,34634,32413,NA
+"Central","Coho","Prince William Sound","Copper River Delta",32000,67000,"SEG","2003",41096,89815,72180,99980,101082,89270,53820,76892,41294
+"Central","Sockeye","Prince William Sound","Copper River Delta",55000,130000,"SEG","2003",71065,75735,73150,69385,58406,98896,88285,67950,69292
+"Central","Chum","Prince William Sound","Eastern District",50000,NA,"lower-bound SEG","2006",198683,94046,198921,108833,113135,109403,123814,74740,55219
+"Central","Sockeye","Prince William Sound","Eshamy Lake",13000,28000,"BEG","2009",55187,40478,39845,13443,23523,41823,16646,18495,24025
+"Central","Chum","Prince William Sound","Northern District",20000,NA,"lower-bound SEG","2006",75473,30531,44272,42456,30657,52039,49669,38791,37358
+"Central","Chum","Prince William Sound","Northwestern District",5000,NA,"lower-bound SEG","2006",6373,16194,12736,10371,12696,25860,10778,28051,34290
+"Central","Chum","Prince William Sound","Southeastern District",8000,NA,"lower-bound SEG","2006",37526,104906,116131,42344,25547,26739,60464,21614,16453
+"Central","Sockeye","Prince William Sound","Upper Copper River",300000,500000,"SEG","2003",493736,572610,461050,438482,541247,605874,638029,496451,NA
+"Southeast","Chinook","Southeast","Andrew Creek",650,1500,"BEG","1998",2055,1708,1160,2991,1979,2124,1736,981,628
+"Southeast","Coho","Southeast","Auke Creek",200,500,"BEG","1994",842,1112,585,416,450,582,352,600,360
+"Southeast","Coho","Southeast","Berners River",4000,9200,"BEG","1994",19290,27700,10110,14450,5220,5470,3915,6870,4230
+"Southeast","Chinook","Southeast","Blossom River",250,500,"BEG","1997",204,224,203,333,445,339,135,257,123
+"Southeast","Chinook","Southeast","Chickamin River",450,900,"BEG","1997",1010,1013,964,798,924,1330,893,1086,611
+"Southeast","Sockeye","Southeast","Chilkat Lake",70000,150000,"BEG","2009",131687,134424,113000,119000,84000,73000,68000,71700,153000
+"Southeast","Chinook","Southeast","Chilkat River",1750,3500,"BEG","2003",4517,4051,5657,3422,3366,3039,1442,3233,4463
+"Southeast","Coho","Southeast","Chilkat River",30000,70000,"BEG","2006",108698,205429,134340,67465,38589,80683,25493,57376,47548
+"Southeast","Chum","Southeast","Chilkat River Fall",75000,170000,"SEG","2009",312000,206000,166000,310000,202000,704000,331000,451000,337000
+"Southeast","Sockeye","Southeast","Chilkoot Lake",38000,86000,"SEG","2009",76283,58361,74515,75634,51254,96254,72561,32957,33537
+"Southeast","Chum","Southeast","Cholmondeley Sound Fall",30000,48000,"SEG","2009",45000,39000,75000,60000,15000,54000,18000,49500,39000
+"Southeast","Sockeye","Southeast","East Alsek-Doame River",13000,26000,"BEG","2003",18545,14200,36400,33300,50000,29000,40100,8000,12000
+"Southeast","Chum","Southeast","Excursion River Fall",4000,18000,"SEG","2009",17750,4680,6300,5200,1100,2203,6000,8000,1400
+"Southeast","Coho","Southeast","Ford Arm Lake",1300,2100,"BEG","1994",2178,7109,6789,3539,4257,4737,2567,5173,2164
+"Southeast","Coho","Southeast","Hugh Smith Lake",500,1600,"BEG","2009",1580,3291,1510,840,1732,891,1224,1741,2282
+"Southeast","Sockeye","Southeast","Hugh Smith Lake ",8000,18000,"OEG","2003",3825,6166,19568,19734,23872,42112,33743,3588,9483
+"Southeast","Chinook","Southeast","Keta River",250,500,"BEG","1997",343,411,322,376,497,747,311,363,172
+"Southeast","Coho","Southeast","Ketchikan Survey Index",4250,8500,"BEG","2006",11475,12223,11859,9904,14840,6912,4488,16680,8226
+"Southeast","Chinook","Southeast","King Salmon River",120,240,"BEG","1997",149,155,119,135,143,150,181,120,109
+"Southeast","Chinook","Southeast","Klukshu (Alsek) River",1100,2300,"BEG","1998",1738,2141,1661,2455,1034,568,674,465,1535
+"Southeast","Sockeye","Southeast","Klukshu River",7500,15000,"BEG","2000",9248,23587,32120,13721,3167,12890,8479,2731,5731
+"Southeast","Coho","Southeast","Lost River",2200,NA,"lower-bound SEG","2009",3190,8093,6394,5047,1241,3500,2542,NA,3581
+"Southeast","Sockeye","Southeast","Lost River",1000,NA,"lower-bound SEG","2009",1440,1800,3000,1100,1500,1018,180,146,NA
+"Southeast","Sockeye","Southeast","Mainstem Stikine River",20000,40000,"SEG","1987",40855,31387,57972,36748,34788,27603,27493,14500,23000
+"Southeast","Sockeye","Southeast","McDonald Lake",55000,120000,"SEG","2009",42768,25776,110633,28759,61043,31357,29086,20700,51000
+"Southeast","Coho","Southeast","Montana Creek",400,1200,"SEG","2006",1119,2448,808,364,351,1110,324,405,698
+"Southeast","Pink","Southeast","Northern Southeast Inside",2500000,6000000,"BEG","2009",5270000,5470000,6680000,5210000,6680000,3960000,4740000,1470000,3650000
+"Southeast","Chum","Southeast","Northern Southeast Inside Summer",149000,NA,"lower-bound SEG","2009",229000,397000,210000,242000,185000,282000,149000,99000,107000
+"Southeast","Pink","Southeast","Northern Southeast Outside",750000,2500000,"BEG","2009",2370000,2300000,3510000,2190000,3840000,1960000,2310000,1730000,1820000
+"Southeast","Chum","Southeast","Northern Southeast Outside Summer",19000,NA,"lower-bound SEG","2009",58000,19000,30000,86000,77000,57000,34000,46000,15000
+"Southeast","Coho","Southeast","Peterson Creek",100,250,"SEG","2006",106,195,203,284,139,439,226,660,123
+"Southeast","Chum","Southeast","Port Camden Fall",2000,7000,"SEG","2009",NA,450,676,3300,2110,2420,505,1400,1711
+"Southeast","Sockeye","Southeast","Redoubt Lake",7000,25000,"OEG","2003",3665,23943,69893,77263,65653,103953,66938,10146,12851
+"Southeast","Sockeye","Southeast","Redoubt Lake",10000,25000,"BEG","2003",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Southeast","Chum","Southeast","Security Bay Fall",5000,15000,"SEG","2009",3500,6000,8700,13100,2750,15000,5400,11700,5100
+"Southeast","Coho","Southeast","Sitka Survey Index",400,800,"BEG","2006",1515,1868,1101,1124,1668,2647,1066,1117,1156
+"Southeast","Chinook","Southeast","Situk River",450,1050,"BEG","2003",562,1000,2163,698,595,695,677,413,902
+"Southeast","Coho","Southeast","Situk River",3300,9800,"BEG","1994",5030,40000,6009,10284,2514,8533,5763,NA,5814
+"Southeast","Sockeye","Southeast","Situk River",30000,70000,"BEG","2003",57692,65383,89700,42500,66500,87080,61799,22434,83959
+"Southeast","Pink","Southeast","Situk River (even-year)",42000,105000,"BEG","1995",NA,98790,NA,145914,NA,115100,NA,140000,NA
+"Southeast","Pink","Southeast","Situk River (odd-year)",54000,200000,"BEG","1995",121267,NA,375333,NA,279648,NA,229000,NA,62300
+"Southeast","Pink","Southeast","Southern Southeast",3000000,8000000,"BEG","2009",10990000,8850000,9780000,8260000,9400000,4330000,10590000,6290000,7200000
+"Southeast","Chum","Southeast","Southern Southeast Summer",68000,NA,"lower-bound SEG","2009",125000,55000,66000,74000,66000,76000,132000,13000,41000
+"Southeast","Sockeye","Southeast","Speel Lake",4000,13000,"BEG","2003",12735,5016,7014,7813,7538,4165,3099,1750,3700
+"Southeast","Chinook","Southeast","Stikine River",14000,28000,"BEG","2000",63523,50875,46824,48900,40501,24400,16442,21900,12596
+"Southeast","Sockeye","Southeast","Tahltan Lake",18000,30000,"BEG","1993",14676,17340,53533,62952,43046,53455,20874,10646,30700
+"Southeast","Chinook","Southeast","Taku River",19000,36000,"BEG","2009",46644,55044,36435,75032,38725,42296,14854,27383,20762
+"Southeast","Coho","Southeast","Taku River",35000,NA,"MT","1995",104394,219360,183038,132405,91830,140028,49632,95360,104320
+"Southeast","Sockeye","Southeast","Taku River",71000,80000,"SEG","1986",144286,103343,160366,106688,120053,146151,81800,70442,71200
+"Southeast","Coho","Southeast","Tsiu/Tsivat Rivers",10000,29000,"BEG","1994",17000,31000,35850,NA,16600,14500,14000,25200,28000
+"Southeast","Chinook","Southeast","Unuk River",1800,3800,"BEG","2009",10541,6988,5546,3963,4742,5645,5718,3109,3103
+"Central","Chinook","Upper Cook Inlet","Alexander Creek ",2100,6000,"SEG","2002",2282,1936,2012,2215,2140,885,480,150,275
+"Central","Chinook","Upper Cook Inlet","Campbell Creek",50,700,"SEG","2008",717,744,747,964,1097,1052,NA,439,554
+"Central","Sockeye","Upper Cook Inlet","Chelatna Lake",20000,65000,"SEG","2009",NA,NA,NA,NA,NA,18433,41290,73469,17865
+"Central","Chinook","Upper Cook Inlet","Chuitna River",1200,2900,"SEG","2002",1501,1394,2339,2938,1307,1911,1180,586,1040
+"Central","Chinook","Upper Cook Inlet","Chulitna River",1800,5100,"SEG","2002",2353,9002,NA,2162,2838,2862,5166,2514,2093
+"Central","Chinook","Upper Cook Inlet","Clear (Chunilna) Creek ",950,3400,"SEG","2002",2096,3496,NA,3417,1924,1520,3310,1795,1205
+"Central","Chum","Upper Cook Inlet","Clearwater Creek",3800,8400,"SEG","2002",14570,8864,7200,3900,NA,NA,NA,4530,8300
+"Central","Sockeye","Upper Cook Inlet","Crescent River",30000,70000,"BEG","2005",78081,62833,122457,103000,125000,92000,79406,62029,NA
+"Central","Chinook","Upper Cook Inlet","Crooked Creek ",650,1700,"SEG","2002",1381,958,2554,2196,1903,1516,964,881,619
+"Central","Chinook","Upper Cook Inlet","Deshak River",13000,28000,"SEG","2002",27966,28535,39257,57934,37725,30864,18714,7533,11960
+"Central","Sockeye","Upper Cook Inlet","Fish Creek (Knik)",20000,70000,"SEG","2002",43486,90483,91952,20000,12000,32000,27948,19339,83480
+"Central","Chinook","Upper Cook Inlet","Goose Creek ",250,650,"BEG","2002",NA,565,175,417,468,306,105,117,65
+"Central","Coho","Upper Cook Inlet","Jim Creek",450,700,"SEG","2002",1019,2473,1421,4652,1464,2389,725,1890,1331
+"Central","Sockeye","Upper Cook Inlet","Judd Lake",25000,55000,"SEG","2009",NA,NA,NA,NA,NA,40633,58134,54304,43153
+"Central","Sockeye","Upper Cook Inlet","Kasilof River",150000,300000,"OEG","2002",297000,215000,347000,575000,346000,366000,336886,300000,296000
+"Central","Sockeye","Upper Cook Inlet","Kasilof River",150000,250000,"BEG","2002",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Central","Sockeye","Upper Cook Inlet","Kenai River",500000,1000000,"OEG","1999",481932,744884,927632,1131210,1121634,1327054,602186,407138,594000
+"Central","Sockeye","Upper Cook Inlet","Kenai River",500000,800000,"SEG","2005",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Central","Chinook","Upper Cook Inlet","Kenai River - Early Run ",5300,9000,"SEG","2005",14073,6185,10097,11855,16387,18428,12500,11743,9800
+"Central","Chinook","Upper Cook Inlet","Kenai River - Early Run ",4000,9000,"OEG","2005",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Central","Chinook","Upper Cook Inlet","Kenai River - Late Run ",17800,35700,"BEG","1999",17947,30464,23736,40198,26046,24423,32683,23413,18000
+"Central","Chinook","Upper Cook Inlet","Lake Creek",2500,7100,"BEG","2002",4661,4852,8153,7598,6345,5300,4081,2004,1394
+"Central","Sockeye","Upper Cook Inlet","Larson Lake",15000,50000,"SEG","2009",NA,NA,NA,NA,9751,57411,47736,35040,41929
+"Central","Chinook","Upper Cook Inlet","Lewis River",250,800,"SEG","2002",502,439,878,1000,441,341,0,120,111
+"Central","Chinook","Upper Cook Inlet","Little Susitna River",900,1800,"SEG","2002",1238,1660,1114,1694,2095,1855,1731,1297,1028
+"Central","Coho","Upper Cook Inlet","Little Susitna River",10100,17700,"SEG","2002",30587,47938,10877,40199,16839,NA,17573,18485,9523
+"Central","Chinook","Upper Cook Inlet","Little Willow Creek ",450,1800,"SEG","2002",2084,1680,879,2227,1784,816,1103,NA,776
+"Central","Chinook","Upper Cook Inlet","Montana Creek ",1100,3100,"SEG","2002",1930,2357,2576,2117,2600,1850,1936,1357,1460
+"Central","Sockeye","Upper Cook Inlet","Packers Creek",15000,30000,"SEG","2008",NA,NA,NA,NA,22000,NA,46637,25247,16473
+"Central","Chinook","Upper Cook Inlet","Peters Creek ",1000,2600,"SEG","2002",4226,2959,3998,3757,1508,1114,1225,NA,1283
+"Central","Chinook","Upper Cook Inlet","Prairie Creek ",3100,9200,"SEG","2002",5191,7914,4095,5570,3862,3570,5036,3039,3500
+"Central","Sockeye","Upper Cook Inlet","Russian River - Early Run",14000,37000,"SEG","2002",78255,85943,23650,56582,52903,80524,27298,30989,52178
+"Central","Sockeye","Upper Cook Inlet","Russian River - Late Run",30000,110000,"SEG","2005",74964,62115,157469,110244,59473,89160,53068,46638,80088
+"Central","Chinook","Upper Cook Inlet","Sheep Creek ",600,1200,"SEG","2002",NA,854,NA,285,760,580,400,NA,500
+"Central","Chinook","Upper Cook Inlet","Talachulitna River ",2200,5000,"SEG","2002",3309,7824,9573,8352,4406,6152,3871,2964,2608
+"Central","Chinook","Upper Cook Inlet","Theordore River ",500,1700,"SEG","2002",1237,934,1059,491,478,958,486,345,352
+"Central","Chinook","Upper Cook Inlet","Willow Creek ",1600,2800,"SEG","2002",3132,2533,3855,2840,2411,2193,1373,1255,1133
+"Central","Sockeye","Upper Cook Inlet","Yentna River",90000,160000,"SEG","2002",83532,78591,180813,71281,36921,92045,79901,90180,NA
+"AYK","Chinook","Yukon","Anvik River",1100,1700,"SEG","2005",1420,1713,1100,3679,2421,1876,1529,992,832
+"AYK","Chum","Yukon","Anvik River",350000,700000,"BEG","2005",224058,462101,251358,365691,525391,992378,459038,374929,182988
+"AYK","Chinook","Yukon","Canada Mainstem",45000,NA,"Agreement","Annual",42483,42359,80594,48469,68551,62933,34903,34008,63876
+"AYK","Chum","Yukon","Chandalar River",74000,152000,"BEG","2001",111000,90000,214000,137000,497000,245000,228000,178000,150000
+"AYK","Chinook","Yukon","Chena River",2800,5700,"BEG","2001",9696,6967,8739,9645,NA,2936,3576,3212,5253
+"AYK","Coho","Yukon","Delta Clearwater River",5200,17000,"SEG","2005",47000,39000,106000,38000,34000,17000,15000,7500,17000
+"AYK","Chum","Yukon","Delta River",6000,13000,"BEG","2001",8000,12000,23000,25000,28000,14055,19000,23000,13000
+"AYK","Chinook","Yukon","East Fork Andreafsky River",960,1700,"SEG","2005",1065,1447,1116,2879,1715,590,1758,278,NA
+"AYK","Chum","Yukon","East Fork Andreafsky River",65000,130000,"BEG","2001",NA,45019,22603,62730,20127,102260,69642,57259,8770
+"AYK","Chum","Yukon","Fishing Branch River (Canada)",50000,120000,"Agreement","2001",22000,14000,30000,20000,121000,30000,34000,20000,26000
+"AYK","Chinook","Yukon","Gisasa River",420,1100,"SEG","2005",1298,506,NA,731,958,843,593,487,515
+"AYK","Chum","Yukon","Mainstem Yukon River",600000,1000000,"OEG","2001",338081,1088463,1168518,1357826,2439616,3767044,1726885,1665667,1283206
+"AYK","Chum","Yukon","Mainstem Yukon River",300000,600000,"BEG","2001",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"AYK","Chinook","Yukon","Nulato River",940,1900,"SEG","2005",1884,1584,NA,1321,553,1292,2583,922,2260
+"AYK","Chinook","Yukon","Salcha River",3300,6500,"BEG","2001",13328,4644,15500,15761,5988,10679,5639,2731,12774
+"AYK","Chum","Yukon","Sheenjek River",50000,104000,"BEG","2001",54000,32000,44000,38000,438000,160000,65000,50000,54000
+"AYK","Chum","Yukon","Tanana River",61000,136000,"BEG","2001",117000,138000,230000,124000,419000,223000,359000,NA,140000
+"AYK","Chum","Yukon","Toklat River",15000,33000,"BEG","2001",6000,29000,21000,35000,NA,NA,NA,NA,NA
+"AYK","Chum","Yukon","Upper Yukon River Tributaries",152000,312000,"BEG","2001",187000,135000,271000,195000,1056000,436000,327000,248000,NA
+"AYK","Chinook","Yukon","West Fork Andreafsky River",640,1600,"SEG","2005",570,917,1578,1317,1492,824,976,262,1678
+"AYK","Chum","Yukon","Yukon R. Mainstem (Canada)",80000,NA,"Agreement","2001",34000,99000,143000,154000,438000,211000,227000,174000,92000
+"AYK","Chum","Yukon","Yukon River Drainage",300000,600000,"BEG","2001",338000,398000,695000,538000,1997000,874000,917000,560000,463000

@@ -48,6 +48,7 @@
         position: relative;
         z-index: 5;
         background-image: url("./assets/header-bg.jpg");
+        background-image: url("./assets/header-2.jpg");
         background-size: cover;
         background-position: center;
         color: white;
@@ -724,7 +725,8 @@
 
       var map = new mapboxgl.Map({
         container: "map",
-        style: config.style,
+        // style: config.style,
+        style: "mapbox://styles/mapbox/outdoors-v12",
         center: config.chapters[0].location.center,
         zoom: config.chapters[0].location.zoom,
         bearing: config.chapters[0].location.bearing,
@@ -796,6 +798,11 @@
           clearMarkers("decadeMarkers"); // ensure your code populates window.decadeMarkers = []
           removeLayerAndSource("decade-points"); // if you also draw a layer/source
           closeAllPopups();
+          clearDecadeMarkers();
+        },
+        "escapement-monitored-regions-comparison-chapter": () => {
+          clearMarkers("dualMarkers"); // removes all comparison markers
+          closeAllPopups();
         },
       };
 
@@ -848,6 +855,22 @@
 
         return [...new Set(matches.map((m) => m.Species))];
       }
+
+      function firstSymbolLayerId() {
+        const layers = map.getStyle().layers || [];
+        const sym = layers.find((l) => l.type === "symbol");
+        return sym ? sym.id : undefined; // place below labels
+      }
+
+      function safeRemoveSourceAndLayers(sourceId) {
+        const style = map.getStyle();
+        if (!style?.layers) return;
+        style.layers
+          .filter((l) => l.source === sourceId)
+          .forEach((l) => map.getLayer(l.id) && map.removeLayer(l.id));
+        if (map.getSource(sourceId)) map.removeSource(sourceId);
+      }
+
       // Function to fetch Bristol Bay boundary
       async function fetchAllADFGBoundingBoxes(doi) {
         const metadataUrl = `https://knb.ecoinformatics.org/knb/d1/mn/v2/object/${encodeURIComponent(
@@ -1125,9 +1148,9 @@
 
               if (exists) {
                 const popupContent = `
-            <strong>${regionName}</strong><br>
-            <img src="${imgPath}" style="width:100%;max-width:400px;">
-          `;
+                  <strong>${regionName}</strong><br>
+                  <img src="${imgPath}" style="width:100%;max-width:400px;">
+                `;
 
                 const marker = new mapboxgl.Marker({
                   color: config.markerColor,
@@ -1255,7 +1278,7 @@
 
               const popupContent = exists
                 ? `<strong>${regionName}</strong><br>
-                 <img src="${imgPath}" style="width:100%;max-width:400px;">`
+                       <img src="${imgPath}" style="width:100%;max-width:400px;">`
                 : `<strong>${regionName}</strong><br>No chart available`;
 
               const marker = new mapboxgl.Marker({ color: "#2ca02c" })
@@ -1665,12 +1688,12 @@
                     : "";
 
                   const popupHTML = `
-                      <div style="max-width:320px">
-                        <strong>${name}</strong>
-                        ${blurbHtml}
-                        ${includesHtml}
-                      </div>
-                    `;
+                            <div style="max-width:320px">
+                              <strong>${name}</strong>
+                              ${blurbHtml}
+                              ${includesHtml}
+                            </div>
+                          `;
 
                   const marker = new mapboxgl.Marker({
                     color: config.markerColor,
@@ -1728,6 +1751,32 @@
                 chapter.dataoneDOI
               );
 
+              // testing NAIP layer
+              const sourceId = "naip-raster";
+              const beforeId = firstSymbolLayerId(); // keep labels on top
+
+              if (!map.getSource(sourceId)) {
+                map.addSource(sourceId, {
+                  type: "raster",
+                  url: "mapbox://mapbox.satellite", // Satellite (NAIP-backed in US)
+                  tileSize: 256,
+                });
+
+                map.addLayer(
+                  {
+                    id: "naip-raster",
+                    type: "raster",
+                    source: sourceId,
+                    paint: { "raster-opacity": 1.0 },
+                  },
+                  beforeId
+                );
+              } else {
+                // Re-show if returning to the chapter
+                map.setLayoutProperty("naip-raster", "visibility", "visible");
+              }
+              // end testing NAIP layer
+
               if (coords) {
                 const sourceId = "bristol-bay-bbox";
 
@@ -1781,41 +1830,168 @@
                 });
               }
             }
-            if (chapter.id === "survey-sites-chapter" && chapter.dataoneDOI) {
-              if (window.regionMarkers) {
-                window.regionMarkers.forEach((m) => m.remove());
-              }
-              window.regionMarkers = [];
+            // if (chapter.id === "survey-sites-chapter" && chapter.dataoneDOI) {
+            //   if (window.regionMarkers) {
+            //     window.regionMarkers.forEach((m) => m.remove());
+            //   }
+            //   window.regionMarkers = [];
 
-              const geojson = await fetchAllGeographicRegions(
+            //   const geojson = await fetchAllGeographicRegions(
+            //     chapter.dataoneDOI
+            //   );
+
+            //   if (geojson && geojson.features.length > 0) {
+            //     geojson.features.forEach((feature) => {
+            //       const coords = feature.geometry.coordinates;
+            //       const description = feature.properties.description;
+
+            //       const marker = new mapboxgl.Marker({
+            //         color: config.markerColor,
+            //       })
+            //         .setLngLat(coords)
+            //         .setPopup(
+            //           new mapboxgl.Popup({ offset: 25 }).setHTML(
+            //             `<strong>${description}</strong>`
+            //           )
+            //         )
+            //         .addTo(map);
+
+            //       // Save marker reference for cleanup later
+            //       window.regionMarkers.push(marker);
+            //     });
+
+            //     const bounds = new mapboxgl.LngLatBounds();
+            //     geojson.features.forEach((f) =>
+            //       bounds.extend(f.geometry.coordinates)
+            //     );
+            //     map.fitBounds(bounds, { padding: 100, duration: 1500 });
+            //     map.fitBounds(bounds, {
+            //       padding: getChapterPadding(chapter),
+            //       duration: 1500,
+            //     });
+            //   }
+
+            // }
+
+            if (chapter.id === "survey-sites-chapter" && chapter.dataoneDOI) {
+              const geojson = await fetchAllADFGBoundingBoxes(
                 chapter.dataoneDOI
               );
 
               if (geojson && geojson.features.length > 0) {
-                geojson.features.forEach((feature) => {
-                  const coords = feature.geometry.coordinates;
-                  const description = feature.properties.description;
+                const sourceId = "sampling-regions";
+
+                // Remove old layers if they exist
+                safeRemoveSourceAndLayers(sourceId, [
+                  "sampling-regions",
+                  "sampling-regions-outline",
+                  "sampling-regions-highlight",
+                ]);
+
+                // Clean up old markers
+                if (window.regionMarkers) {
+                  window.regionMarkers.forEach((m) => m.remove());
+                }
+                window.regionMarkers = [];
+
+                // Add GeoJSON source
+                map.addSource(sourceId, {
+                  type: "geojson",
+                  data: geojson,
+                });
+
+                // Add fill polygons
+                map.addLayer({
+                  id: sourceId,
+                  type: "fill",
+                  source: sourceId,
+                  paint: {
+                    "fill-color": "#3FB1CE",
+                    "fill-opacity": 0.15,
+                  },
+                });
+
+                // Add outlines
+                map.addLayer({
+                  id: `${sourceId}-outline`,
+                  type: "line",
+                  source: sourceId,
+                  paint: {
+                    "line-color": "#08519c",
+                    "line-width": 2,
+                  },
+                });
+
+                // Add center markers for each polygon
+                geojson.features.forEach((f) => {
+                  const coords = f.geometry.coordinates[0];
+                  // Compute centroid
+                  const lats = coords.map((c) => c[1]);
+                  const lngs = coords.map((c) => c[0]);
+                  const centroid = [
+                    (Math.min(...lngs) + Math.max(...lngs)) / 2,
+                    (Math.min(...lats) + Math.max(...lats)) / 2,
+                  ];
+
+                  // Compose popup HTML using REGION_INFO
+                  const name = f.properties.description;
+                  const info = REGION_INFO[name];
+                  const includesHtml = info?.includes?.length
+                    ? `<div style="margin-top:.25rem"><em>Includes:</em> ${info.includes.join(
+                        ", "
+                      )}</div>`
+                    : "";
+                  const blurbHtml = info?.blurb
+                    ? `<div style="margin-top:.35rem">${info.blurb}</div>`
+                    : "";
+
+                  const popupHTML = `
+                            <div style="max-width:320px">
+                              <strong>${name}</strong>
+                              ${blurbHtml}
+                              ${includesHtml}
+                            </div>
+                          `;
 
                   const marker = new mapboxgl.Marker({
                     color: config.markerColor,
                   })
-                    .setLngLat(coords)
+                    .setLngLat(centroid)
                     .setPopup(
-                      new mapboxgl.Popup({ offset: 25 }).setHTML(
-                        `<strong>${description}</strong>`
-                      )
+                      new mapboxgl.Popup({ offset: 25 })
+                        .setHTML(popupHTML)
+                        .on("open", () => {
+                          if (map.getLayer(`${sourceId}-highlight`)) {
+                            map.setFilter(`${sourceId}-highlight`, [
+                              "==",
+                              ["get", "regionId"],
+                              f.properties.regionId,
+                            ]);
+                          }
+                        })
+                        .on("close", () => {
+                          if (map.getLayer(`${sourceId}-highlight`)) {
+                            map.setFilter(`${sourceId}-highlight`, [
+                              "==",
+                              ["get", "regionId"],
+                              "",
+                            ]);
+                          }
+                        })
                     )
                     .addTo(map);
 
-                  // Save marker reference for cleanup later
+                  // (Optional) tag as custom if showMarkers are re-enabled
+                  marker.getElement().setAttribute("data-custom", "1");
+
                   window.regionMarkers.push(marker);
                 });
 
+                // Zoom to cover all bounding boxes
                 const bounds = new mapboxgl.LngLatBounds();
                 geojson.features.forEach((f) =>
-                  bounds.extend(f.geometry.coordinates)
+                  f.geometry.coordinates[0].forEach((c) => bounds.extend(c))
                 );
-                map.fitBounds(bounds, { padding: 100, duration: 1500 });
                 map.fitBounds(bounds, {
                   padding: getChapterPadding(chapter),
                   duration: 1500,
@@ -1887,6 +2063,7 @@
                     let adjustedCoords = coords;
                     if (ds.doi === "doi:10.5063/BR8QMX") {
                       // adjustedCoords = [coords[0], coords[1] + 0.1]; // shift latitude a bit north
+                      console.log("Adjusting");
                       adjustedCoords = [coords[0] + 0.15, coords[1] + 0.15];
                     }
 
@@ -1894,28 +2071,28 @@
                     const speciesList = matchRegion(csvData, regionName);
 
                     const popupContent = `
-                        <strong>${regionName}</strong><br>
-                        ${
-                          speciesList.length > 0
-                            ? "Species: " + speciesList.join(", ")
-                            : "No species data found"
-                        }
-                      `;
+                              <strong>${regionName}</strong><br>
+                              ${
+                                speciesList.length > 0
+                                  ? "Species: " + speciesList.join(", ")
+                                  : "No species data found"
+                              }
+                            `;
 
-                    // const marker = new mapboxgl.Marker({ color: ds.color })
-                    //   .setLngLat(adjustedCoords)
-                    //   .setPopup(
-                    //     new mapboxgl.Popup({ offset: 25 }).setHTML(
-                    //       `<strong>${regionName}</strong><br>Dataset: ${ds.doi}`
-                    //     )
-                    //   )
-                    //   .addTo(map);
-                    const marker = new mapboxgl.Marker({ color: "#1f77b4" })
-                      .setLngLat(coords)
+                    const marker = new mapboxgl.Marker({ color: ds.color })
+                      .setLngLat(adjustedCoords)
                       .setPopup(
-                        new mapboxgl.Popup({ offset: 25 }).setHTML(popupContent)
+                        new mapboxgl.Popup({ offset: 25 }).setHTML(
+                          `<strong>${regionName}</strong><br>Dataset: ${ds.doi}`
+                        )
                       )
                       .addTo(map);
+                    // const marker = new mapboxgl.Marker({ color: "#1f77b4" })
+                    //   .setLngLat(coords)
+                    //   .setPopup(
+                    //     new mapboxgl.Popup({ offset: 25 }).setHTML(popupContent)
+                    //   )
+                    //   .addTo(map);
 
                     window.dualMarkers.push(marker);
                   });

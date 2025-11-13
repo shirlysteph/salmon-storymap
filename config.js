@@ -66,15 +66,22 @@ var config = {
       hidden: false,
       title: "SASAP Regions",
       image: "./assets/SASAP-logo.jpg",
-      description: `SASAP regions refer to the geographical and socio-ecological regions defined in the SASAP project 
-      to organize and standardize salmon data across Alaska based on ecological, cultural, and management boundaries. 
-      These regions act as data aggregation units for:
-        •	subsistence harvest statistics
-        •	commercial catch
-        •	escapement data
-        •	ASL (age, sex, length) sampling
-        •	salmon runs and productivity
-        •	climate and habitat information`,
+      description: `<p>
+          SASAP regions refer to the geographical and socio-ecological regions defined in the 
+          <strong>State of Alaska’s Salmon and People (SASAP)</strong> project to organize and 
+          standardize salmon data across Alaska based on ecological, cultural, and management boundaries. 
+          These regions act as data aggregation units for:
+        </p>
+
+        <ul>
+          <li>Subsistence harvest statistics</li>
+          <li>Commercial catch</li>
+          <li>Escapement data</li>
+          <li>ASL (age, sex, length) sampling</li>
+          <li>Salmon runs and productivity</li>
+          <li>Climate and habitat information</li>
+        </ul><br>
+        <strong>Dataset Source:</strong> <a href="https://knb.ecoinformatics.org/view/doi:10.5063/QV3JZW" target="_blank">doi:10.5063/QV3JZW</a>`,
       //   "This chapter shows all geographic regions defined in the dataset doi:10.5063/QV3JZW, displayed as bounding boxes on the map.",
       // description: `Age, sex, and length (ASL) data are collected from thousands of Chinook <i>Oncorhynchus tshawytscha</i>, summer
       //     chum <i>O. keta</i>, fall chum <i>O. keta</i>, sockeye <i>O. nerka</i> and coho salmon <i>O. kisutch</i> in the Arctic-Yukon-Kuskokwim
@@ -97,9 +104,10 @@ var config = {
       alignment: "left",
       hidden: false,
       title: "Bristol Bay, Alaska",
-      image: "./assets/bristol-bay.jpg",
-      description:
-        "Bristol Bay in Alaska is home to the largest wild runs of sockeye salmon in the world, and to the people and communities that rely on them.",
+      image: "./assets/bristol-bay-sockeye.jpg",
+      description: `The Bristol Bay watershed in southwestern Alaska supports the largest sockeye salmon fishery in the world. The watershed supports production 
+        of all five species of Pacific salmon found in North America: sockeye, coho, Chinook, chum, and pink.<br>
+        <i>Image courtesy: Jason Ching</i>`,
       location: {
         // center: [-157.5, 58.9],
         // zoom: 6,
@@ -117,10 +125,10 @@ var config = {
       id: "survey-sites-chapter",
       alignment: "right",
       hidden: false,
-      title: "ADFG's Survey Sites highlighted in Bristol Bay",
-      image: "./assets/salmon-run.jpg",
+      title: "ADFG's Sockeye Salmon Survey Sites in Bristol Bay",
+      image: "./assets/adfg-geographicRegions.jpg",
       description:
-        "These points indicate salmon sampling points covered by ADFG’s <a href='https://knb.ecoinformatics.org/view/doi:10.5063/QV3JZW' target='_blank'>Sockeye salmon brood tables, Bristol Bay, Alaska, 1955-2016</a> dataset. <br>  <br> Annual estimates of the total run (commercial catch plus escapement), and samples of ages collected from these sample points were used to construct brood tables, also called run reconstructions, or the number of recruits per age class. These data are useful for salmon biologists to understand salmon productivity and salmon life histories. ",
+        "These points indicate sockeye salmon sampling points covered by ADFG’s <a href='https://knb.ecoinformatics.org/view/doi:10.5063/QV3JZW' target='_blank'>Sockeye salmon brood tables, Bristol Bay, Alaska, 1955-2016</a> dataset. <br>  <br> Annual estimates of the total run (commercial catch plus escapement), and samples of ages collected from these sample points were used to construct brood tables, also called run reconstructions, or the number of recruits per age class. These data are useful for salmon biologists to understand salmon productivity and salmon life histories. ",
       location: {
         // center: [-157, 58],
         // zoom: 8.5,
@@ -138,7 +146,8 @@ var config = {
       id: "salmon-length-trends",
       alignment: "right",
       hidden: false,
-      title: "Sockeye salmon brood tables, Bristol Bay, Alaska, 1955-2016",
+      title:
+        "Observing declines in Sockeye salmon size, Bristol Bay, Alaska, 1955-2016",
       image: "./assets/salmon-run.jpg",
       description: `
       Select a salmon species to view its average size trends in Bristol Bay.<br><br>
@@ -164,33 +173,33 @@ var config = {
       onChapterEnter: [],
       onChapterExit: [],
     },
-    // {
-    //   id: "escapement-monitored-regions-comparison-chapter",
-    //   alignment: "left",
-    //   hidden: false,
-    //   title:
-    //     "River Systems where Pacific Salmon Escapement Monitoring was conducted by ADFG",
-    //   // image: "./assets/dual-dataset.jpg",
-    //   description: `
-    //     <p>Comparison of ADFG's escapement datasets for two years compiled in SASAP. Plot how many rivers had escapement monitoring in a given year</p>
-    //     <div class="legend">
-    //       <div><span class="legend-color" style="background:#1f77b4;"></span> Dataset A (doi:10.5063/639N5V)</div>
-    //       <div><span class="legend-color" style="background:#ff7f0e;"></span> Dataset B (doi:10.5063/BR8QMX)</div>
-    //     </div>
-    //   `,
-    //   location: {
-    //     center: [-157.5, 60],
-    //     zoom: 4,
-    //     pitch: 0,
-    //     bearing: 0,
-    //   },
-    //   mapAnimation: "flyTo",
-    //   rotateAnimation: false,
-    //   datasets: [
-    //     { doi: "doi:10.5063/639N5V", color: "#1f77b4", time: "2001 to 2009" }, // blue
-    //     { doi: "doi:10.5063/BR8QMX", color: "#ff7f0e", time: "2001 to 2009" }, // orange
-    //   ],
-    // },
+    {
+      id: "escapement-monitored-regions-comparison-chapter",
+      alignment: "left",
+      hidden: false,
+      title:
+        "River Systems where Pacific Salmon Escapement Monitoring was conducted by ADFG",
+      // image: "./assets/dual-dataset.jpg",
+      description: `
+        <p>Comparison of ADFG's escapement datasets for two years compiled in SASAP. Plot how many rivers had escapement monitoring in a given year</p>
+        <div class="legend">
+          <div><span class="legend-color" style="background:#1f77b4;"></span> Dataset A (doi:10.5063/639N5V)</div>
+          <div><span class="legend-color" style="background:#ff7f0e;"></span> Dataset B (doi:10.5063/BR8QMX)</div>
+        </div>
+      `,
+      location: {
+        // center: [-157.5, 60],
+        // zoom: 4,
+        // pitch: 0,
+        // bearing: 0,
+      },
+      mapAnimation: "flyTo",
+      rotateAnimation: false,
+      datasets: [
+        { doi: "doi:10.5063/639N5V", color: "#1f77b4", time: "2001 to 2009" }, // blue
+        { doi: "doi:10.5063/BR8QMX", color: "#ff7f0e", time: "2007 to 2015" }, // orange
+      ],
+    },
     // {
     //   id: "dataset-28061R-chapter",
     //   alignment: "left",
@@ -212,35 +221,35 @@ var config = {
     //   rotateAnimation: false,
     //   dataoneDOI: "doi:10.5063/28061R",
     // },
-    // {
-    //   id: "decade-chapter",
-    //   alignment: "left",
-    //   hidden: false,
-    //   title: "Escapement Locations by Decade",
-    //   description: `
-    //     <p>Select a decade to view escapement locations.</p>
-    //     <select id="decadeDropdown">
-    //       <option value="1920_1929">1920–1929</option>
-    //       <option value="1930_1939">1930–1939</option>
-    //       <option value="1940_1949">1940–1949</option>
-    //       <option value="1950_1959">1950–1959</option>
-    //       <option value="1960_1969">1960–1969</option>
-    //       <option value="1970_1979">1970–1979</option>
-    //       <option value="1980_1989">1980–1989</option>
-    //       <option value="1990_1999">1990–1999</option>
-    //       <option value="2000_2009">2000–2009</option>
-    //       <option value="2010_2019">2010–2019</option>
-    //       <option value="2020_2029">2020–2029</option>
-    //     </select>
-    //   `,
-    //   location: {
-    //     center: [-157.5, 60], // Alaska
-    //     zoom: 4,
-    //     pitch: 0,
-    //     bearing: 0,
-    //   },
-    //   mapAnimation: "flyTo",
-    //   rotateAnimation: false,
-    // },
+    {
+      id: "decade-chapter",
+      alignment: "left",
+      hidden: false,
+      title: "Escapement Locations by Decade",
+      description: `
+        <p>Select a decade to view escapement locations.</p>
+        <select id="decadeDropdown">
+          <option value="1920_1929">1920–1929</option>
+          <option value="1930_1939">1930–1939</option>
+          <option value="1940_1949">1940–1949</option>
+          <option value="1950_1959">1950–1959</option>
+          <option value="1960_1969">1960–1969</option>
+          <option value="1970_1979">1970–1979</option>
+          <option value="1980_1989">1980–1989</option>
+          <option value="1990_1999">1990–1999</option>
+          <option value="2000_2009">2000–2009</option>
+          <option value="2010_2019">2010–2019</option>
+          <option value="2020_2029">2020–2029</option>
+        </select>
+      `,
+      location: {
+        // center: [-157.5, 60], // Alaska
+        // zoom: 4,
+        // pitch: 0,
+        // bearing: 0,
+      },
+      mapAnimation: "flyTo",
+      rotateAnimation: false,
+    },
   ],
 };
