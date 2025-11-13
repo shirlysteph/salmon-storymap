@@ -17,7 +17,7 @@ var config = {
   use3dTerrain: false, //set true for enabling 3D maps.
   auto: false,
   title: "The Declining Size and Age of Salmon in Alaskan Waters",
-  subtitle: "A narrative using data compiled for the Bristol Bay region",
+  subtitle: `A Geospatial Narrative Using SASAP Data for the Bristol Bay Region`,
   // byline: "Contributed by a I.M. Amapper",
   footer:
     'Created using <a href="https://github.com/mapbox/storytelling" target="_blank">Mapbox Storytelling</a> template.',
@@ -33,16 +33,23 @@ var config = {
       description: `
   <div class="cover-overlay">
     <div class="cover-text">
-      <p>
-      The size and age of salmon returning to Alaska rivers is generally declining across species. 
-      Understanding why requires more than a single dataset or perspective. It demands finding, connecting, 
-      and piecing together information scattered across agencies, decades, and regions.
+      <p style="font-size:1.28em; line-height:1.75; margin-bottom:1.4em; font-family:'Montserrat', sans-serif;">
+        Long-term observations across Alaska show a decline in the 
+        <strong>size</strong> and <strong>age</strong> of returning salmon. These patterns are not isolated to a single species 
+        or river system; they appear across large spatial and temporal scales.
       </p>
 
-      <p>
-      Making these data findable and aligned transforms a tangle of disconnected records into a clear picture 
-      of change. With integrated datasets, long-term patterns emerge. With synthesis, hidden trends become visible. 
-      And with visualization, anyone can explore how Alaska’s salmon, and the communities that depend on them, are being transformed.
+      <p style="font-size:1.28em; line-height:1.75; margin-bottom:1.4em; font-family:'Montserrat', sans-serif;">
+        Investigating these trends requires an integrated evidence base. Harvest records, 
+        escapement counts, ASL (age, sex, length) samples, run reconstructions, and environmental 
+        datasets are typically maintained by different agencies and collected with varying 
+        methods across decades. When kept separate, these data provide only a partial view of 
+        salmon population dynamics.
+      </p>
+
+      <p style="font-size:1.28em; line-height:1.75; margin-bottom:1.4em; font-family:'Montserrat', sans-serif;">
+        By aligning and synthesizing these heterogeneous datasets, previously obscured 
+        patterns become detectable. Complex processes can now also be communicated through clear, data-driven visual narratives. 
       </p>
 
     </div>
@@ -127,8 +134,10 @@ var config = {
       hidden: false,
       title: "ADFG's Sockeye Salmon Survey Sites in Bristol Bay",
       image: "./assets/adfg-geographicRegions.jpg",
-      description:
-        "These points indicate sockeye salmon sampling points covered by ADFG’s <a href='https://knb.ecoinformatics.org/view/doi:10.5063/QV3JZW' target='_blank'>Sockeye salmon brood tables, Bristol Bay, Alaska, 1955-2016</a> dataset. <br>  <br> Annual estimates of the total run (commercial catch plus escapement), and samples of ages collected from these sample points were used to construct brood tables, also called run reconstructions, or the number of recruits per age class. These data are useful for salmon biologists to understand salmon productivity and salmon life histories. ",
+      description: `These points indicate sampling points along the main river systems of Bristol Bay covered by Alaska Department of Fish and Game. Data collected at 
+        these points were use to construct sockeye salmon brood tables (run reconstructions) from 1955-2016.<br>
+         <strong>Dataset Source:</strong> <a href="https://knb.ecoinformatics.org/view/doi:10.5063/K35S22" target="_blank">doi:10.5063/K35S22</a>
+         `,
       location: {
         // center: [-157, 58],
         // zoom: 8.5,
@@ -147,10 +156,10 @@ var config = {
       alignment: "right",
       hidden: false,
       title:
-        "Observing declines in Sockeye salmon size, Bristol Bay, Alaska, 1955-2016",
+        "Observing trends in Sockeye Salmon Size in Bristol Bay from 2010-2016",
       image: "./assets/salmon-run.jpg",
       description: `
-      Select a salmon species to view its average size trends in Bristol Bay.<br><br>
+      Select a salmon species to view its average size trends.<br><br>
       <label for="species">Species: </label>
       <select id="species">
         <option value="">Select</option>
@@ -159,7 +168,8 @@ var config = {
         <option value="sockeye">Sockeye</option>
         <option value="coho">Coho</option>
         <option value="pink">Pink</option>
-      </select>
+      </select><br>
+         <strong>Dataset Source:</strong> <a href="https://knb.ecoinformatics.org/view/doi:10.5063/K35S22" target="_blank">doi:10.5063/K35S22</a>
     `,
       location: {
         // center: [-157, 58],
@@ -178,13 +188,12 @@ var config = {
       alignment: "left",
       hidden: false,
       title:
-        "River Systems where Pacific Salmon Escapement Monitoring was conducted by ADFG",
+        "River Systems where Pacific Salmon Escapement Goals were set by ADFG",
       // image: "./assets/dual-dataset.jpg",
       description: `
-        <p>Comparison of ADFG's escapement datasets for two years compiled in SASAP. Plot how many rivers had escapement monitoring in a given year</p>
         <div class="legend">
-          <div><span class="legend-color" style="background:#1f77b4;"></span> Dataset A (doi:10.5063/639N5V)</div>
-          <div><span class="legend-color" style="background:#ff7f0e;"></span> Dataset B (doi:10.5063/BR8QMX)</div>
+          <div><span class="legend-color" style="background:#1f77b4;"></span> 2001 - 2009 (<a href="https://knb.ecoinformatics.org/view/doi:10.5063/639N5V" target="_blank">doi:10.5063/639N5V</a>)</div>
+          <div><span class="legend-color" style="background:#ff7f0e;"></span> 2007 - 2015 (<a href="https://knb.ecoinformatics.org/view/doi:10.5063/BR8QMX" target="_blank">doi:10.5063/BR8QMX</a>)</div>
         </div>
       `,
       location: {
@@ -227,7 +236,8 @@ var config = {
       hidden: false,
       title: "Escapement Locations by Decade",
       description: `
-        <p>Select a decade to view escapement locations.</p>
+        <p>Locations where daily salmon escapement counts were captured from 1922-2017.<br>
+        Select a decade to view escapement locations.</p>
         <select id="decadeDropdown">
           <option value="1920_1929">1920–1929</option>
           <option value="1930_1939">1930–1939</option>
@@ -240,7 +250,8 @@ var config = {
           <option value="2000_2009">2000–2009</option>
           <option value="2010_2019">2010–2019</option>
           <option value="2020_2029">2020–2029</option>
-        </select>
+        </select><br>
+         <strong>Dataset Source:</strong> <a href="https://knb.ecoinformatics.org/view/doi:10.5063/28061R" target="_blank">doi:10.5063/28061R</a>
       `,
       location: {
         // center: [-157.5, 60], // Alaska
